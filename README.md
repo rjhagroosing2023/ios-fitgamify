@@ -89,7 +89,7 @@ Original App Design Project - README Template
 ## Wireframes
 
 ### Login Screen
-![Login Screen](wireframes/Login screen.png)
+![Login Screen](Login screen.png)
 
 ### Home Dashboard
 ![Home Dashboard](home_dashboard.png)
