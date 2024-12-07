@@ -89,7 +89,7 @@ Original App Design Project - README Template
 ## Wireframes
 
 ### Login Screen
-![Login Screen](Login screen.png)
+![Login Screen](https://github.com/FAU-Fall2024-iOS-Mobile-App/final-project-rjhagroosing2023/blob/main/Login%20screen.png)
 
 ### Home Dashboard
 ![Home Dashboard](home_dashboard.png)
