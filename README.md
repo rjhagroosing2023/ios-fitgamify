@@ -92,16 +92,16 @@ Original App Design Project - README Template
 ![Login Screen](wireframes/Login screen.png)
 
 ### Home Dashboard
-![Home Dashboard](wireframes/home_dashboard.png)
+![Home Dashboard](home_dashboard.png)
 
 ### Workout Log Screen
-![Workout Log Screen](wireframes/log.png)
+![Workout Log Screen](log.png)
 
 ### Leaderboard Screen
-![Leaderboard Screen](wireframes/leaderboard.png)
+![Leaderboard Screen](leaderboard.png)
 
 ### Profile Screen
-![Profile Screen](wireframes/profile.png)
+![Profile Screen](profile.png)
 
 ### Settings Screen
-![Settings Screen](wireframes/settings.png)
+![Settings Screen](settings.png)
