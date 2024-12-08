@@ -8,11 +8,22 @@
 import SwiftUI
 
 struct CustomSecureField: View {
+    var placeholder: String
+    @Binding var text: String
+
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        SecureField(placeholder, text: $text)
+            .padding()
+            .background(Color(.systemGray6))
+            .cornerRadius(10)
+            .shadow(radius: 2)
     }
 }
 
-#Preview {
-    CustomSecureField()
+struct CustomSecureField_Previews: PreviewProvider {
+    static var previews: some View {
+        CustomSecureField(placeholder: "Password", text: .constant(""))
+            .padding()
+            .previewLayout(.sizeThatFits)
+    }
 }
