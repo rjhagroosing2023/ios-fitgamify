@@ -8,8 +8,9 @@
 import Foundation
 
 struct UserWorkout: Identifiable {
-    let id = UUID() // Automatically generate a unique ID for each workout
+    let id: String // Unique identifier
     let name: String
-    let duration: Int // Workout duration in minutes
-    let calories: Int // Calories burned during the workout
+    let type: String
+    let duration: Int
+    let calories: Int
 }

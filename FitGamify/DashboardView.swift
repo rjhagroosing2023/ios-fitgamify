@@ -14,6 +14,8 @@ struct DashboardView: View {
     @State private var motivationalQuote: String = "Loading inspirational quote..."
     @State private var motivationalAuthor: String = ""
     @State private var isLoading: Bool = true
+    
+    private let firebaseStatsURL = "https://firestore.googleapis.com/v1/projects/fitgamify-9304b/databases/(default)/documents/users/user123"
 
     var body: some View {
         NavigationStack {
@@ -83,11 +85,44 @@ struct DashboardView: View {
 
     // MARK: - Fetch User Stats
     private func fetchUserStats() {
-        // Simulating API call or Firebase integration
-        // Replace with real backend code
-        self.caloriesBurned = 1234
-        self.workoutsLogged = 15
-        self.pointsEarned = 345
+        guard let url = URL(string: firebaseStatsURL) else {
+            print("Invalid Firebase URL")
+            return
+        }
+
+        URLSession.shared.dataTask(with: url) { data, response, error in
+            DispatchQueue.main.async {
+                if let error = error {
+                    print("Error fetching stats: \(error.localizedDescription)")
+                    return
+                }
+
+                guard let data = data,
+                      let jsonResponse = try? JSONSerialization.jsonObject(with: data, options: []) as? [String: Any],
+                      let fields = jsonResponse["fields"] as? [String: Any] else {
+                    print("Invalid response format")
+                    return
+                }
+
+                if let caloriesField = fields["caloriesBurned"] as? [String: Any],
+                   let caloriesValue = caloriesField["integerValue"] as? String,
+                   let calories = Int(caloriesValue) {
+                    self.caloriesBurned = calories
+                }
+
+                if let workoutsField = fields["workoutsLogged"] as? [String: Any],
+                   let workoutsValue = workoutsField["integerValue"] as? String,
+                   let workouts = Int(workoutsValue) {
+                    self.workoutsLogged = workouts
+                }
+
+                if let pointsField = fields["pointsEarned"] as? [String: Any],
+                   let pointsValue = pointsField["integerValue"] as? String,
+                   let points = Int(pointsValue) {
+                    self.pointsEarned = points
+                }
+            }
+        }.resume()
     }
 
     // MARK: - Fetch Motivational Quote
