@@ -46,17 +46,17 @@ Original App Design Project - README Template
 
 ### 2. Screen Archetypes
 
-- [ ] [**Login/Sign-Up Screen**]
+- [x] [**Login/Sign-Up Screen**]
 * [Required User Feature: Users can create accounts or log in.]
-- [ ] [**Home Dashboard**]
+- [x] [**Home Dashboard**]
 * [Shows current fitness stats, recent activities, and daily progress.]
-- [ ] [**Workout Log**]
+- [x] [**Workout Log**]
 * [Allows users to input completed exercises.]
-- [ ] [**Leaderboard**]
+- [x] [**Leaderboard**]
 * [Displays rankings among friends based on points earned.] 
-- [ ] [**Profile Screen**]
+- [x] [**Profile Screen**]
 * [Displays user details and achievements.]
-- [ ] [**Settings**]
+- [x] [**Settings**]
 * [Allows users to customize goals and notifications.]
 
 ### 3. Navigation
@@ -64,26 +64,26 @@ Original App Design Project - README Template
 **Tab Navigation** (Tab to Screen)
 
 
-- [ ] [First Tab, e.g., Home]
-- [ ] [Second Tab, e.g., Dashboard]
-- [ ] [Third Tab, e.g., Log]
-- [ ] [Fourth Tab, e.g., Workout Log]
-- [ ] [Fifth Tab, e.g., Leaderboard]
-- [ ] [Sixth Tab, e.g., Rankings]
-- [ ] [Seventh Tab, e.g., Profile]
-- [ ] [Eighth Tab, e.g., User Details]
+- [x] [First Tab, e.g., Home]
+- [x] [Second Tab, e.g., Dashboard]
+- [x] [Third Tab, e.g., Log]
+- [x] [Fourth Tab, e.g., Workout Log]
+- [x] [Fifth Tab, e.g., Leaderboard]
+- [x] [Sixth Tab, e.g., Rankings]
+- [x] [Seventh Tab, e.g., Profile]
+- [x] [Eighth Tab, e.g., User Details]
 
 **Flow Navigation** (Screen to Screen)
 
-- [ ] [**Login**]
+- [x] [**Login**]
   * Leads to [**Home**]
-- [ ] [**Home**]
+- [x] [**Home**]
   * Leads to [**Log**]
-- [ ] [**Log**]
+- [x] [**Log**]
   * Leads to [**Leaderboard**]
-- [ ] [**Leaderboard**]
+- [x] [**Leaderboard**]
   * Leads to [**Profile**]
-- [ ] [**Profile**]
+- [x] [**Profile**]
   * Leads to [**Settings**]
 
 ## Wireframes
