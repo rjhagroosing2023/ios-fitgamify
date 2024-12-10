@@ -75,20 +75,23 @@ struct SettingsView: View {
 
     // MARK: - Handle Notification Toggle
     private func handleNotificationToggle(isEnabled: Bool) {
-        // Add functionality to handle notification preferences
-        // Example: Store the preference in UserDefaults
+        // Store the notification preference locally
         UserDefaults.standard.set(isEnabled, forKey: "isNotificationsEnabled")
         print("Notifications enabled: \(isEnabled)")
     }
 
     // MARK: - Handle Logout
     private func handleLogout() {
-        // Firebase REST API doesn't have a specific "logout" endpoint.
-        // Clearing session data locally to simulate a logout.
+        // Simulate clearing session data locally
         UserDefaults.standard.removeObject(forKey: "idToken") // Clear session token
         alertMessage = "You have been logged out."
         showAlert = true
-        // Here, you would redirect the user to the LoginView, if needed.
+
+        // Redirect to LoginView
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+            // Forcefully terminate the app's main view hierarchy
+            UIApplication.shared.windows.first?.rootViewController = UIHostingController(rootView: LoginView())
+        }
     }
 }
 
@@ -112,11 +115,5 @@ struct AboutView: View {
             .padding()
             .navigationTitle("About")
         }
-    }
-}
-
-struct SettingsView_Previews: PreviewProvider {
-    static var previews: some View {
-        SettingsView()
     }
 }

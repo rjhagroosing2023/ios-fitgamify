@@ -58,6 +58,9 @@ struct LeaderboardView: View {
                         }
                         .listStyle(PlainListStyle())
                         .background(Color.clear)
+                        .refreshable {
+                            fetchLeaderboardData()
+                        }
                     }
                 }
                 .padding()
@@ -104,6 +107,7 @@ struct LeaderboardView: View {
                             }
                             return nil
                         }
+                        .sorted(by: { $0.points > $1.points }) // Sort in descending order of points
                     } else {
                         errorMessage = "Invalid JSON structure"
                     }
